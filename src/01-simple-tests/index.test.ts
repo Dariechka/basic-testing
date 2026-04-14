@@ -58,7 +58,7 @@ describe('simpleCalculator tests', () => {
       simpleCalculator({ a: 6.7, b: '44', action: Action.Add }),
     ).toBeNull();
     expect(
-      simpleCalculator({ a: null, b: BigInt(6), action: Action.Multiply }),
+      simpleCalculator({ a: 2, b: BigInt(6), action: Action.Multiply }),
     ).toBeNull();
   });
 });
