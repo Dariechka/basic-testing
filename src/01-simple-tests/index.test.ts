@@ -21,9 +21,7 @@ describe('simpleCalculator tests', () => {
       7.5,
     );
     expect(simpleCalculator({ a: 1, b: -1, action: Action.Multiply })).toBe(-1);
-    expect(simpleCalculator({ a: -3, b: -2, action: Action.Multiply })).toBe(
-      6,
-    );
+    expect(simpleCalculator({ a: -3, b: -2, action: Action.Multiply })).toBe(6);
   });
 
   test('should divide two numbers', () => {
